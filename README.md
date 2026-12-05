@@ -6,11 +6,11 @@ I'm looking for **summer 2027 internships**. The full story is on my site: **[sh
 
 #### Projects
 
-| | |
+| Project | What it does |
 | --- | --- |
 | **[Isotherm](https://github.com/shourya0mehta/isotherm)** | A live, profitable trading bot for Kalshi's daily temperature markets. Its forecast is 18% more accurate than NOAA's across 24 cities. |
 | **[Villicus](https://villicus.onrender.com)** | A satellite monitoring platform that shows farmland inspectors where to walk and drafts their reports. It named the crop right on 99% of 240 USDA-labeled fields. |
-| **[Fuel Gauge](https://github.com/shourya0mehta/fuel-gauge)** | An open-source Python package that maps any wildfire camera's view onto real terrain from one photo, down to 0.04° error. |
+| **[Fuel&nbsp;Gauge](https://github.com/shourya0mehta/fuel-gauge)** | An open-source Python package that maps any wildfire camera's view onto real terrain from one photo, down to 0.04° error. |
 | **[kymo](https://github.com/shourya0mehta/kymo)** | An AI agent tool that clicks, types and scrolls through a web app like a real user, catching 22 kinds of UX bugs unit tests miss. |
 | **[windtunnel](https://github.com/shourya0mehta/windtunnel)** | Test a prediction-market strategy before it flies: build it from blocks, replay it on real Kalshi or Polymarket history and score it against the market. |
 
